@@ -1,0 +1,19 @@
+TechBlog Internship Project
+
+This project is a responsive multi-page website built using HTML, CSS, and JavaScript.
+
+Pages:
+- Home
+- About
+- Contact
+
+Features:
+- Responsive design
+- Navigation menu
+- JavaScript form validation
+- Console data logging
+
+Technologies Used:
+HTML5
+CSS3
+JavaScript
